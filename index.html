@@ -739,4 +739,6 @@ GamepadSupport.init({
 </script>
 <!-- gamepad:end -->
 <script src="studio-logo.js?v=1" data-src="studio-logo-boh.webp" data-alt="Book of Heaven" data-when="state==='title'" data-corner="br" data-cornerl="br" data-h="54" data-hl="46"></script>
+
+<!--plays--><script>(function(){try{if(window.__paPlaySent||!/^https?:$/.test(location.protocol))return;window.__paPlaySent=1;var p="peters-arcade-3ecb5",k="AIzaSyDF1az3jKEZFcT7FP5j1FzjslDxMGL2VmE",g="tams-heavenly-hair-salon";fetch("https://firestore.googleapis.com/v1/projects/"+p+"/databases/(default)/documents:commit?key="+k,{method:"POST",headers:{"Content-Type":"application/json"},keepalive:true,body:JSON.stringify({writes:[{transform:{document:"projects/"+p+"/databases/(default)/documents/plays/"+g,fieldTransforms:[{fieldPath:"count",increment:{integerValue:"1"}},{fieldPath:"lastPlayed",setToServerValue:"REQUEST_TIME"}]}}]})}).catch(function(){})}catch(e){}})();<\/script><!--/plays-->
 </body></html>
